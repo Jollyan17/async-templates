@@ -11,7 +11,22 @@
 <body>
   <h1>Callbacks to Promises</h1>
   <p>Output comes later? This is normal for timers: the Console shows each line when its time has come.</p>
+///previous code
+ <!-- <p> function loadUser(callback) {
+  setTimeout(() => callback({ id: 1, name: "Aisha" }), 200);
+}
 
+function loadOrders(user, callback) {
+  setTimeout(() => callback(["Keyboard", "Mouse"]), 200);
+}
+
+loadUser((user) => {
+  console.log("User: " + user.name);
+
+  loadOrders(user, (orders) => {
+    console.log("Orders: " + orders.join(", "));
+  });
+});</p> -->
   <script src="script.js"></script>
 </body>
 </html>

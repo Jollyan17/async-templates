@@ -15,3 +15,7 @@ function getNumber() {
 }
 
 // your code
+getNumber()
+  .then((number) => number * 2)
+  .then((double) => double + 1)
+  .then((result) => console.log("Result: " + result));

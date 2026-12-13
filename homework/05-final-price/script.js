@@ -15,3 +15,7 @@ function getPrice() {
 }
 
 // your code
+getPrice()
+  .then((price) => price * 0.9)
+  .then((discounted) => discounted + 15)
+  .then((total) => console.log("Total: " + total));
